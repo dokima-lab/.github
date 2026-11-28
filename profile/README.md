@@ -18,10 +18,10 @@ and the readers for instrument file formats will all live here.
 ## How it works
 
 ```mermaid
-flowchart TD
-    A["Raw instrument file<br>(protected)"] --> B["AI model reads,<br>plans and asks"]
-    B --> C["Validated plugin<br>does the maths"]
-    C --> D["Result with its source<br>and trust badge"]
+flowchart LR
+    A["Raw file<br>(protected)"] --> B["AI model<br>plans"]
+    B --> C["Plugin does<br>the maths"]
+    C --> D["Result with<br>source + badge"]
 ```
 
 ## What Dokima is designed to do
