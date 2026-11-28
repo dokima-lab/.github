@@ -1,0 +1,33 @@
+**Dokima Lab** is building open-source tools that turn raw lab-instrument files into checked, traceable
+results. The name comes from the Greek *δοκιμή*, "test, proof".
+
+Our main project is **Dokima**, an assistant for analysing experimental data. An AI model reads the messy
+files, plans, asks and explains; **validated plugins do the maths**. The assistant, its analysis plugins
+and the readers for instrument file formats will all live here.
+
+## What Dokima is designed to do
+
+- **The AI model never does the maths.** Numbers come from tested plugin code.
+- **Every number shows its source:** file, method, standard and plugin version, and every measured input
+  (like a specimen width) must say where it came from.
+- **Raw data is never written.** On macOS and Linux the operating system blocks changes. On Windows, for
+  now, changes are detected afterwards but not prevented, and the report says so.
+- **Every result shows a trust badge.** Only plugins that pass official reference tests with known answers,
+  and an independent review, get the *Verified* badge.
+- **Any OpenAI-compatible model** works, including local ones. File contents go only to the model you choose.
+
+## Repositories
+
+| Repository | What it is |
+|---|---|
+| [dokima](https://github.com/dokima-lab/dokima) | The assistant: design documents and plugin specification |
+
+## Status
+
+Early design stage: **there is no working software yet**. The first milestone covers tensile testing and
+areal surface texture (roughness from AFM and profilometers). We are not taking issues or contributions
+until then.
+
+Dokima is not certified for any testing standard; always check results against your lab's own procedures.
+The core and our own plugins are [MIT-licensed](https://github.com/dokima-lab/dokima/blob/main/LICENSE);
+plugins that depend on GPL-licensed readers are published separately under the GPL.
