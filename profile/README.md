@@ -1,9 +1,28 @@
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/362469983?v=4&s=192" width="96" height="96" alt="Dokima Lab logo">
+</p>
+<h3 align="center">Checked, traceable results from raw lab data</h3>
+<p align="center">
+  <a href="https://github.com/dokima-lab/dokima/blob/main/docs/design.md">Design</a> ·
+  <a href="https://github.com/dokima-lab/dokima/blob/main/docs/plugin-spec.md">Plugin spec</a> ·
+  <a href="https://github.com/dokima-lab/.github/blob/main/SECURITY.md">Security</a>
+</p>
+
 **Dokima Lab** is building open-source tools that turn raw lab-instrument files into checked, traceable
 results. The name comes from the Greek *δοκιμή*, "test, proof".
 
 Our main project is **Dokima**, an assistant for analysing experimental data. An AI model reads the messy
 files, plans, asks and explains; **validated plugins do the maths**. The assistant, its analysis plugins
 and the readers for instrument file formats will all live here.
+
+## How it works
+
+```mermaid
+flowchart LR
+    A["Raw instrument file<br>(protected)"] --> B["AI model reads,<br>plans and asks"]
+    B --> C["Validated plugin<br>does the maths"]
+    C --> D["Result with its source<br>and trust badge"]
+```
 
 ## What Dokima is designed to do
 
