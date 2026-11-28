@@ -17,12 +17,10 @@ and the readers for instrument file formats will all live here.
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A["Raw file<br>(protected)"] --> B["AI model<br>plans"]
-    B --> C["Plugin does<br>the maths"]
-    C --> D["Result with<br>source + badge"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./flow-dark.svg">
+  <img src="./flow-light.svg" width="100%" alt="Raw file (protected), then AI model (reads, plans, asks), then plugin (does the maths), then result (source and badge)">
+</picture>
 
 ## What Dokima is designed to do
 
