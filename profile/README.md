@@ -18,7 +18,7 @@ and the readers for instrument file formats will all live here.
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["Raw instrument file<br>(protected)"] --> B["AI model reads,<br>plans and asks"]
     B --> C["Validated plugin<br>does the maths"]
     C --> D["Result with its source<br>and trust badge"]
