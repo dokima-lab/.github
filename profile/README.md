@@ -38,6 +38,7 @@ and the readers for instrument file formats will all live here.
 | Repository | What it is |
 |---|---|
 | [dokima](https://github.com/dokima-lab/dokima) | The assistant: design documents and plugin specification |
+| [pi](https://github.com/dokima-lab/pi) | Dokima's fork of the [pi](https://github.com/earendil-works/pi) agent (branch `dokima`): the `dokima` command, read-only for now |
 
 ## Status
 
